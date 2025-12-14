@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>kold studios | web design</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <div class="logo">kold studios</div>
+      <ul class="nav-links">
+        <li><a href="#services">services</a></li>
+        <li><a href="#portfolio">portfolio</a></li>
+        <li><a href="#contact">contact</a></li>
+      </ul>
+    </nav>
+
+    <header class="hero">
+      <h1>cute, clean websites for small businesses</h1>
+      <p>designed to feel effortless, modern, and human.</p>
+      <a href="#contact" class="btn">get in touch</a>
+    </header>
+
+    <main class="container">
+      <section id="services">
+        <h2>services</h2>
+        <div class="cards">
+          <div class="card">website design</div>
+          <div class="card">website redesigns</div>
+          <div class="card">mobile-friendly layouts</div>
+        </div>
+      </section>
+
+      <section id="portfolio">
+        <h2>portfolio</h2>
+        <p>projects coming soon ✨</p>
+      </section>
+
+     <section id="contact">
+  <h2>contact</h2>
+
+  <form
+    action="https://formspree.io/f/xwpgzwnq"
+    method="POST"
+    class="contact-form"
+  >
+    <input
+      type="text"
+      name="name"
+      placeholder="your name"
+      required
+    />
+
+    <input
+      type="email"
+      name="email"
+      placeholder="your email"
+      required
+    />
+
+    <textarea
+      name="message"
+      placeholder="tell me about your project"
+      required
+    ></textarea>
+
+    <button type="submit">send message</button>
+  </form>
+</section>
+
+
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> kold studios</p>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
